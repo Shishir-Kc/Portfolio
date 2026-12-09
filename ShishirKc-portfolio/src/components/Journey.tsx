@@ -54,9 +54,9 @@ const WORK: Work[] = [
   {
     name: "Arcademia",
     status: "Launching soon",
-    line: "Class 12 learning, the fun way.",
+    line: "Adaptive learning, the fun way.",
     about:
-      "A smarter way to study for Class 12. I co-founded it and lead its vision and strategy, and the team is putting the finishing touches on the first release.",
+      "Arcademia is an adaptive learning platform from Itahari, Nepal that teaches CDC curriculum subjects through each student's interests and hobbies, making learning fun and engaging.",
     facts: [["Role", "Co-founder, CEO"], ["Since", "2026"]],
     link: { label: "Visit arcademia.app", href: "https://arcademia.app/" },
     media: { type: "image", src: arcademiaShot, alt: "The Arcademia site, announcing that it will be ready soon" },

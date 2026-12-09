@@ -5,39 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" href="/favicon.ico" />
 
-    <title>Shishir Khatri | AI &amp; Backend Engineer</title>
-    <meta
-      name="description"
-      content="Portfolio of Shishir Khatri, AI &amp; Backend Engineer in Nepal building digital reality with modern technologies."
-    />
+    <title>Shishir Khatri | Co-founder and CEO of Arcademia</title>
+    <meta name="description" content="Shishir Khatri, Co-founder and CEO of Arcademia and AI &amp; Backend Engineer in Nepal, building APIs, servers and databases." />
     <meta name="author" content="Shishir Kc" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://shishirkhatri.com.np/" />
 
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://shishirkhatri.com.np" />
+    <meta property="og:url" content="https://shishirkhatri.com.np/" />
     <meta property="og:site_name" content="Shishir Kc Portfolio" />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:title" content="Shishir Khatri | AI &amp; Backend Engineer" />
-    <meta
-      property="og:description"
-      content="Building digital reality with modern technologies. AI &amp; Backend Engineer in Nepal."
-    />
+    <meta property="og:title" content="Shishir Khatri | Co-founder and CEO of Arcademia" />
+    <meta property="og:description" content="Shishir Khatri, Co-founder and CEO of Arcademia and AI &amp; Backend Engineer in Nepal, building APIs, servers and databases." />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Shishir Khatri | AI &amp; Backend Engineer" />
-    <meta
-      name="twitter:description"
-      content="Building digital reality with modern technologies. AI &amp; Backend Engineer in Nepal."
-    />
+    <!-- summary until there is a share image; then summary_large_image plus og:image -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Shishir Khatri | Co-founder and CEO of Arcademia" />
+    <meta name="twitter:description" content="Shishir Khatri, Co-founder and CEO of Arcademia and AI &amp; Backend Engineer in Nepal, building APIs, servers and databases." />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
+        "@id": "https://shishirkhatri.com.np/#person",
         "name": "Shishir Khatri",
-        "url": "https://shishirkhatri.com.np",
-        "jobTitle": "AI & Backend Engineer",
+        "url": "https://shishirkhatri.com.np/",
+        "jobTitle": "Co-founder and CEO",
+        "worksFor": {
+          "@type": "Organization",
+          "@id": "https://arcademia.app/#organization",
+          "name": "Arcademia",
+          "url": "https://arcademia.app"
+        },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Itahari",
@@ -51,7 +50,38 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!--
+        Static copy for crawlers and no-JS visitors; React replaces it on load.
+        It must match the rendered page word for word. Sources:
+        src/components/Hero.tsx (name, role lines) and src/components/Journey.tsx (ABOUT, the Arcademia entry in WORK).
+      -->
+      <main>
+        <section aria-label="Introduction">
+          <p>AI &amp; Backend Engineer</p>
+          <p>Co-founder and CEO of <a href="https://arcademia.app/">Arcademia</a></p>
+          <h1>Shishir Khatri</h1>
+        </section>
+        <section aria-labelledby="about">
+          <h2 id="about">About</h2>
+          <p>I build backends: APIs, servers, databases and the tools around them. Mostly Python with FastAPI and Django, with more Rust and TypeScript every month. I co-founded Arcademia, where I lead vision and strategy, and I work from Itahari, Nepal.</p>
+        </section>
+        <section aria-labelledby="work">
+          <h2 id="work">Work</h2>
+          <article aria-labelledby="work-0">
+            <p>Launching soon</p>
+            <h3 id="work-0">Arcademia</h3>
+            <p>Adaptive learning, the fun way.</p>
+            <p>Arcademia is an adaptive learning platform from Itahari, Nepal that teaches CDC curriculum subjects through each student's interests and hobbies, making learning fun and engaging.</p>
+            <dl>
+              <div><dt>Role</dt><dd>Co-founder, CEO</dd></div>
+              <div><dt>Since</dt><dd>2026</dd></div>
+            </dl>
+            <a href="https://arcademia.app/">Visit arcademia.app</a>
+          </article>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -157,6 +157,12 @@ export function Hero() {
               <p className="text-outline font-display text-[min(7.6vw,3.5rem)] leading-none tracking-[0.12em] sm:text-[min(4.6vw,4.75rem)]">
                 AI &amp; Backend Engineer
               </p>
+              <p className="mt-[0.5em] text-[min(3.6vw,1rem)] font-medium tracking-[0.18em] text-white/85 uppercase [text-shadow:0_2px_16px_rgb(8_18_40_/_0.6)] sm:text-[min(1.8vw,1.15rem)]">
+                Co-founder and CEO of{" "}
+                <a href="https://arcademia.app/" className="pointer-events-auto underline decoration-white/40 underline-offset-4 hover:decoration-white">
+                  Arcademia
+                </a>
+              </p>
               <h1 className="mt-[0.06em] font-display text-[min(24vw,9rem)] leading-[0.86] tracking-[0.01em] text-white [text-shadow:0_8px_40px_rgb(8_18_40_/_0.35)] sm:text-[min(14vw,13.5rem)]">
                 <span className="block sm:inline">Shishir</span> <span className="block sm:inline">Khatri</span>
               </h1>
