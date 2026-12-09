@@ -50,7 +50,38 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!--
+        Static copy for crawlers and no-JS visitors; React replaces it on load.
+        It must match the rendered page word for word. Sources:
+        src/components/Hero.tsx (name, role lines) and src/components/Journey.tsx (ABOUT, the Arcademia entry in WORK).
+      -->
+      <main>
+        <section aria-label="Introduction">
+          <p>AI &amp; Backend Engineer</p>
+          <p>Co-founder and CEO of <a href="https://arcademia.app/">Arcademia</a></p>
+          <h1>Shishir Khatri</h1>
+        </section>
+        <section aria-labelledby="about">
+          <h2 id="about">About</h2>
+          <p>I build backends: APIs, servers, databases and the tools around them. Mostly Python with FastAPI and Django, with more Rust and TypeScript every month. I co-founded Arcademia, where I lead vision and strategy, and I work from Itahari, Nepal.</p>
+        </section>
+        <section aria-labelledby="work">
+          <h2 id="work">Work</h2>
+          <article aria-labelledby="work-0">
+            <p>Launching soon</p>
+            <h3 id="work-0">Arcademia</h3>
+            <p>Adaptive learning, the fun way.</p>
+            <p>Arcademia is an adaptive learning platform from Itahari, Nepal that teaches CDC curriculum subjects through each student's interests and hobbies, making learning fun and engaging.</p>
+            <dl>
+              <div><dt>Role</dt><dd>Co-founder, CEO</dd></div>
+              <div><dt>Since</dt><dd>2026</dd></div>
+            </dl>
+            <a href="https://arcademia.app/">Visit arcademia.app</a>
+          </article>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
