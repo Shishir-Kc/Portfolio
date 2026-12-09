@@ -54,7 +54,7 @@ const WORK: Work[] = [
   {
     name: "Arcademia",
     status: "Launching soon",
-    line: "Class 12 learning, the fun way.",
+    line: "Adaptive learning, the fun way.",
     about:
       "A smarter way to study for Class 12. I co-founded it and lead its vision and strategy, and the team is putting the finishing touches on the first release.",
     facts: [["Role", "Co-founder, CEO"], ["Since", "2026"]],
